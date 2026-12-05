@@ -1,0 +1,76 @@
+case,family,strategy,prompt,gold_intent,gold_args,expected_slot_status,preload,notes
+test28,batch3_colloquial_opt,batch3_fresh_w3_replay,Pls depth is ugly here; make the AND/inverter netlist faster logically.,optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test28,batch3_colloquial_opt,batch3_fresh_w1_replay,"Could we too many logic levels in the AND-NOT version, please clean that up?",optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test28,batch3_colloquial_opt,batch3_fresh_w2_replay,"I'd prefer if you too many logic levels in the AND-NOT version, please clean that up.",optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test33,batch3_indirect_opt,batch3_fresh_w0_replay,i'd like to end up with a NAND/inverter n8 cone that is not as tall,optimize,"{""cone"": ""n8"", ""keep_basis"": ""nand_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test33,batch3_indirect_opt,batch3_fresh_w1_replay,Could we i'd like to end up with a NAND/inverter n8 cone that is not as tall?,optimize,"{""cone"": ""n8"", ""keep_basis"": ""nand_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test33,batch3_indirect_opt,batch3_fresh_w2_replay,I'd prefer if you i'd like to end up with a NAND/inverter n8 cone that is not as tall.,optimize,"{""cone"": ""n8"", ""keep_basis"": ""nand_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test33,batch3_indirect_opt,batch3_fresh_w4_replay,"For this testcase, i'd like to end up with a NAND/inverter n8 cone that is not as tall.",optimize,"{""cone"": ""n8"", ""keep_basis"": ""nand_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test40,batch3_indirect_opt,batch3_fresh_w2_replay,I'd prefer if you the n14 NAND implementation should finish in fewer levels.,optimize,"{""cone"": ""n14"", ""keep_basis"": ""nand_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test40,batch3_indirect_opt,batch3_fresh_w3_replay,Pls the n14 NAND implementation should finish in fewer levels.,optimize,"{""cone"": ""n14"", ""keep_basis"": ""nand_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test29,batch3_colloquial_opt,batch3_fresh_w0_replay,make this AND plus NOT implementation less serial,optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test29,batch3_colloquial_opt,batch3_fresh_w1_replay,Could we make this AND plus NOT implementation less serial?,optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test29,batch3_colloquial_opt,batch3_fresh_w2_replay,I'd prefer if you make this AND plus NOT implementation less serial.,optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test29,batch3_colloquial_opt,batch3_fresh_w3_replay,Pls make this AND plus NOT implementation less serial.,optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test29,batch3_colloquial_opt,batch3_fresh_w4_replay,"For this testcase, make this AND plus NOT implementation less serial.",optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test32,batch3_constant,batch3_fresh_w0_replay,high-input NAND cases should turn into inverters,propagate_constants,"{""type"": ""nand"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test32,batch3_constant,batch3_fresh_w1_replay,Could we high-input NAND cases should turn into inverters?,propagate_constants,"{""type"": ""nand"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test32,batch3_constant,batch3_fresh_w2_replay,I'd prefer if you high-input NAND cases should turn into inverters.,propagate_constants,"{""type"": ""nand"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test32,batch3_constant,batch3_fresh_w3_replay,Pls high-input NAND cases should turn into inverters.,propagate_constants,"{""type"": ""nand"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test32,batch3_constant,batch3_fresh_w4_replay,"For this testcase, high-input NAND cases should turn into inverters.",propagate_constants,"{""type"": ""nand"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test39,batch3_constant,batch3_fresh_w0_replay,one-fed OR cells should go away,propagate_constants,"{""type"": ""or"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test39,batch3_constant,batch3_fresh_w1_replay,Could we one-fed OR cells should go away?,propagate_constants,"{""type"": ""or"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test39,batch3_constant,batch3_fresh_w2_replay,I'd prefer if you one-fed OR cells should go away.,propagate_constants,"{""type"": ""or"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test39,batch3_constant,batch3_fresh_w3_replay,Pls one-fed OR cells should go away.,propagate_constants,"{""type"": ""or"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test39,batch3_constant,batch3_fresh_w4_replay,"For this testcase, one-fed OR cells should go away.",propagate_constants,"{""type"": ""or"", ""value"": 1}",ok,1,batch3 prefix failure replay target
+test40,batch3_followup,batch3_fresh_w0_replay,number found by the enable scan,last_count,{},ok,1,batch3 prefix failure replay target
+test40,batch3_followup,batch3_fresh_w1_replay,Could we number found by the enable scan?,last_count,{},ok,1,batch3 prefix failure replay target
+test40,batch3_followup,batch3_fresh_w2_replay,I'd prefer if you number found by the enable scan.,last_count,{},ok,1,batch3 prefix failure replay target
+test40,batch3_followup,batch3_fresh_w3_replay,Pls number found by the enable scan.,last_count,{},ok,1,batch3 prefix failure replay target
+test40,batch3_followup,batch3_fresh_w4_replay,"For this testcase, number found by the enable scan.",last_count,{},ok,1,batch3 prefix failure replay target
+test37,batch3_followup,batch3_fresh_w0_replay,how many open things did the floating check report,last_count,{},ok,1,batch3 prefix failure replay target
+test37,batch3_followup,batch3_fresh_w1_replay,Could we how many open things did the floating check report?,last_count,{},ok,1,batch3 prefix failure replay target
+test37,batch3_followup,batch3_fresh_w2_replay,I'd prefer if you how many open things did the floating check report.,last_count,{},ok,1,batch3 prefix failure replay target
+test37,batch3_followup,batch3_fresh_w3_replay,Pls how many open things did the floating check report.,last_count,{},ok,1,batch3 prefix failure replay target
+test37,batch3_followup,batch3_fresh_w4_replay,"For this testcase, how many open things did the floating check report.",last_count,{},ok,1,batch3 prefix failure replay target
+test31,batch3_followup,batch3_fresh_w1_replay,Could we bUF increase from the n2 isolation step?,gates_added_of_type,"{""gtype"": ""buf""}",ok,1,batch3 prefix failure replay target
+test31,batch3_followup,batch3_fresh_w2_replay,I'd prefer if you bUF increase from the n2 isolation step.,gates_added_of_type,"{""gtype"": ""buf""}",ok,1,batch3 prefix failure replay target
+test31,batch3_followup,batch3_fresh_w4_replay,"For this testcase, bUF increase from the n2 isolation step.",gates_added_of_type,"{""gtype"": ""buf""}",ok,1,batch3 prefix failure replay target
+test35,batch3_followup,batch3_fresh_w0_replay,nOR increase after opening XNORs,gates_added_of_type,"{""gtype"": ""nor""}",ok,1,batch3 prefix failure replay target
+test35,batch3_followup,batch3_fresh_w1_replay,Could we nOR increase after opening XNORs?,gates_added_of_type,"{""gtype"": ""nor""}",ok,1,batch3 prefix failure replay target
+test35,batch3_followup,batch3_fresh_w2_replay,I'd prefer if you nOR increase after opening XNORs.,gates_added_of_type,"{""gtype"": ""nor""}",ok,1,batch3 prefix failure replay target
+test35,batch3_followup,batch3_fresh_w3_replay,Pls nOR increase after opening XNORs.,gates_added_of_type,"{""gtype"": ""nor""}",ok,1,batch3 prefix failure replay target
+test35,batch3_followup,batch3_fresh_w4_replay,"For this testcase, nOR increase after opening XNORs.",gates_added_of_type,"{""gtype"": ""nor""}",ok,1,batch3 prefix failure replay target
+test01,batch3_invalid,batch3_fresh_w4_replay,"For this testcase, no design yet, depth of n404.",cone_depth,"{""net"": ""n404""}",design_not_loaded,1,batch3 prefix failure replay target
+test33,batch3_invalid,batch3_fresh_w0_replay,make missing_wire faster,optimize,"{""cone"": ""missing_wire"", ""metric"": ""depth""}",unknown_net,1,batch3 prefix failure replay target
+test33,batch3_invalid,batch3_fresh_w2_replay,I'd prefer if you make missing_wire faster.,optimize,"{""cone"": ""missing_wire"", ""metric"": ""depth""}",unknown_net,1,batch3 prefix failure replay target
+test33,batch3_invalid,batch3_fresh_w3_replay,Pls make missing_wire faster.,optimize,"{""cone"": ""missing_wire"", ""metric"": ""depth""}",unknown_net,1,batch3 prefix failure replay target
+test33,batch3_invalid,batch3_fresh_w4_replay,"For this testcase, make missing_wire faster.",optimize,"{""cone"": ""missing_wire"", ""metric"": ""depth""}",unknown_net,1,batch3 prefix failure replay target
+test28,batch3_colloquial_opt,batch3_fresh_w1_replay,Could we depth is ugly here; make the AND/inverter netlist faster logically?,optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test28,batch3_colloquial_opt,batch3_fresh_w4_replay,"For this testcase, depth is ugly here; make the AND/inverter netlist faster logically.",optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test28,batch3_colloquial_opt,batch3_fresh_w4_replay,"For this testcase, too many logic levels in the AND-NOT version, please clean that up.",optimize,"{""keep_basis"": ""and_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test40,batch3_indirect_opt,batch3_fresh_w0_replay,the n14 NAND implementation should finish in fewer levels,optimize,"{""cone"": ""n14"", ""keep_basis"": ""nand_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test40,batch3_indirect_opt,batch3_fresh_w1_replay,Could we the n14 NAND implementation should finish in fewer levels?,optimize,"{""cone"": ""n14"", ""keep_basis"": ""nand_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test40,batch3_indirect_opt,batch3_fresh_w4_replay,"For this testcase, the n14 NAND implementation should finish in fewer levels.",optimize,"{""cone"": ""n14"", ""keep_basis"": ""nand_not"", ""metric"": ""depth""}",ok,1,batch3 prefix failure replay target
+test28,batch3_basis,batch3_fresh_w4_replay,"For this testcase, i only want AND cells plus inversions in the implementation.",remap_basis,"{""basis"": ""and_not""}",ok,1,batch3 prefix failure replay target
+test29,batch3_basis,batch3_fresh_w4_replay,"For this testcase, no primitive except AND and NOT should be needed.",remap_basis,"{""basis"": ""and_not""}",ok,1,batch3 prefix failure replay target
+test40,batch3_basis,batch3_fresh_w4_replay,"For this testcase, put the circuit into a NAND-with-inverters form.",remap_basis,"{""basis"": ""nand_not""}",ok,1,batch3 prefix failure replay target
+test28,batch3_basis,batch3_fresh_w4_replay,"For this testcase, aNDs and explicit negations only, same function.",remap_basis,"{""basis"": ""and_not""}",ok,1,batch3 prefix failure replay target
+test35,batch3_decompose,batch3_fresh_w4_replay,"For this testcase, please lower XORs into NAND structures.",decompose,"{""kind"": ""xor"", ""target"": ""nand""}",ok,1,batch3 prefix failure replay target
+test35,batch3_decompose,batch3_fresh_w4_replay,"For this testcase, xOR should not remain primitive; implement it by NAND logic.",decompose,"{""kind"": ""xor"", ""target"": ""nand""}",ok,1,batch3 prefix failure replay target
+test33,batch3_decompose,batch3_fresh_w4_replay,"For this testcase, replace XNOR black boxes with NOR logic.",decompose,"{""kind"": ""xnor"", ""target"": ""nor""}",ok,1,batch3 prefix failure replay target
+test33,batch3_decompose,batch3_fresh_w4_replay,"For this testcase, xNOR can be opened up into NOR gates.",decompose,"{""kind"": ""xnor"", ""target"": ""nor""}",ok,1,batch3 prefix failure replay target
+test32,batch3_sweep_merge,batch3_fresh_w4_replay,"For this testcase, throw away gates that cannot ever reach an output.",sweep_dangling,{},ok,1,batch3 prefix failure replay target
+test32,batch3_sweep_merge,batch3_fresh_w4_replay,"For this testcase, dead output-invisible circuitry should be gone.",sweep_dangling,{},ok,1,batch3 prefix failure replay target
+test38,batch3_sweep_merge,batch3_fresh_w4_replay,"For this testcase, same-structure gates should share one representative.",merge_duplicates,{},ok,1,batch3 prefix failure replay target
+test40,batch3_inverters,batch3_fresh_w4_replay,"For this testcase, double inversions are just wires.",collapse_inverters,{},ok,1,batch3 prefix failure replay target
+test40,batch3_inverters,batch3_fresh_w4_replay,"For this testcase, remove pairs of consecutive NOTs.",collapse_inverters,{},ok,1,batch3 prefix failure replay target
+test31,batch3_buffers,batch3_fresh_w4_replay,"For this testcase, one isolated buffer driver per n2 sink.",dedicated_buffers,"{""net"": ""n2""}",ok,1,batch3 prefix failure replay target
+test38,batch3_fanout,batch3_fresh_w1_replay,Could we n1 should not be asked to feed five things directly?,limit_fanout,"{""max_load"": 4, ""net"": ""n1""}",ok,1,batch3 prefix failure replay target
+test38,batch3_fanout,batch3_fresh_w4_replay,"For this testcase, n1 should not be asked to feed five things directly.",limit_fanout,"{""max_load"": 4, ""net"": ""n1""}",ok,1,batch3 prefix failure replay target
+test38,batch3_fanout,batch3_fresh_w4_replay,"For this testcase, put enough buffers on reset n1 to make every branch load <= 4.",limit_fanout,"{""max_load"": 4, ""net"": ""n1""}",ok,1,batch3 prefix failure replay target
+test36,batch3_fanout,batch3_fresh_w4_replay,"For this testcase, no net should have fanout above sixteen.",limit_fanout,"{""max_load"": 16}",ok,1,batch3 prefix failure replay target
+test33,batch3_query_cone,batch3_fresh_w4_replay,"For this testcase, show me every gate contributing to n8.",transitive_fanin,"{""net"": ""n8""}",ok,1,batch3 prefix failure replay target
+test31,batch3_followup,batch3_fresh_w0_replay,bUF increase from the n2 isolation step,gates_added_of_type,"{""gtype"": ""buf""}",ok,1,batch3 prefix failure replay target
+test31,batch3_followup,batch3_fresh_w3_replay,Pls bUF increase from the n2 isolation step.,gates_added_of_type,"{""gtype"": ""buf""}",ok,1,batch3 prefix failure replay target
+test38,batch3_invalid,batch3_fresh_w4_replay,"For this testcase, private buffers for absent_net sinks.",dedicated_buffers,"{""net"": ""absent_net""}",unknown_net,1,batch3 prefix failure replay target
