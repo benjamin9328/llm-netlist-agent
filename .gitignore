@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller build artifacts (submission binary is built via build.sh)
+build/
+dist/
+*.spec
+
+# Generated run artifacts
+results/**/*_out.v
+results/**/*.log
+*.log
+
+# Contest testcases are distributed by the organizers (place them locally)
+testcases/
+
+# ABC binary: build it with scripts/build_abc.sh
+cada1043/bin/
+
+# ABC scratch / history files
+abc.history
+*.history
+
+# Engine-generated spill files
+*_r2r.txt
+*_paths_*.txt
+*_expr_*.txt
+*_artic.txt
+*_zlp.txt
+
+# Secrets / local env (config.yaml ships with placeholders only)
+.env
+*.key
+*.pem
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# PLY parser tables
+parser.out
+parsetab.py
