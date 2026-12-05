@@ -1,0 +1,19 @@
+name: Rocky8 packaging smoke
+
+# Run manually from the Actions tab.
+on:
+  workflow_dispatch:
+
+jobs:
+  rocky8-smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build a static ABC binary
+        run: bash scripts/build_abc.sh
+
+      - name: Build and verify in Rocky Linux 8
+        run: bash scripts/rocky8_build_and_verify.sh alpha
