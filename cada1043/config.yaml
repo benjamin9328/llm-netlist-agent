@@ -1,0 +1,41 @@
+# ICCAD-2026 Problem A - LLM configuration (Section 6.2 / Figure 6 format).
+#
+# The evaluation environment REPLACES api_key with the organisers' own key
+# (Q41), and picks the provider it is testing.  During development use your OWN
+# keys (Q7/Q24) and switch `provider` to test each model (Q11: each LLM is
+# scored separately).
+#
+# RECOMMENDED for dev: set the key via ENVIRONMENT VARIABLE so a real secret
+# never lands in this tracked file (and never gets committed):
+#     export CADA_OPENAI_KEY=sk-...        (or OPENAI_API_KEY)     -> gpt-4o-mini
+#     export CADA_ANTHROPIC_KEY=...        (or ANTHROPIC_API_KEY)  -> claude-haiku-4-5
+# The env var overrides api_key below; the "<YOUR_..._KEY>" placeholders are
+# treated as "no key".  See llm_client.LLMClient._key.
+#
+# NOTE: this system is router-first, so it runs fully offline (no key) for the
+# deterministic engine; the LLM is only consulted for unrecognised wording.
+
+provider: "openai"          # "openai" | "anthropic"
+
+openai:
+  api_key: "<YOUR_OPENAI_API_KEY>"
+  model: "gpt-4o-mini"
+  host: "https://api.openai.com"
+
+anthropic:
+  api_key: "<YOUR_ANTHROPIC_API_KEY>"
+  model: "claude-haiku-4-5"
+  host: "https://api.anthropic.com"
+
+generation:
+  temperature: 0.2
+  # The LLM only returns a small tool-call (intent + args), so 1024 is ample;
+  # the contest example shows 4096 but we cap lower to control output cost.
+  max_output_tokens: 1024
+
+# Agent behaviour (not part of the official schema; safe to omit):
+#   router_first (default) - deterministic router, LLM only as fallback
+#   llm_first              - LLM chooses the tool first, router validates
+#   router_only            - never call the LLM (pure offline determinism)
+agent:
+  mode: "router_first"

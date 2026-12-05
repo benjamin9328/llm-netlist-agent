@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+# ---------------------------------------------------------------------------
+# cada1043_alpha  -  contest entry wrapper.
+#
+# The evaluation environment invokes:
+#       ./cada1043_alpha -config <config_file_path>
+# and pipes natural-language requests on stdin (one per line), reading the
+# #RESPONSE/#END blocks back on stdout.
+#
+# This wrapper just launches the Python agent.  For a self-contained binary
+# (no Python needed on the target machine) build with ./build.sh, which
+# produces a PyInstaller executable of the SAME name that overwrites this
+# wrapper.  Both are invoked identically.
+# ---------------------------------------------------------------------------
+set -euo pipefail
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec python3 "$DIR/src/main.py" "$@"

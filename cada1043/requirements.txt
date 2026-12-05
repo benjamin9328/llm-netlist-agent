@@ -1,0 +1,27 @@
+# Runtime dependencies for cada1043.
+#
+# The agent runs with the PYTHON STANDARD LIBRARY ONLY (urllib for the LLM
+# HTTP calls, no third-party HTTP client), so it works in the offline TSRI
+# environment with nothing pip-installed (Q5.2 / Q6.1b).
+#
+# The packages below are OPTIONAL and only improve quality / speed; the code
+# degrades gracefully to built-in fallbacks when they are absent:
+#
+#   pyslang     -> industrial C++ Verilog front end retained as a robustness
+#                  fallback when the faster contest-specific hand parser
+#                  explicitly rejects an input.  It is bundled into the binary
+#                  via build.sh (--collect-all pyslang).  Use
+#                  CADA_USE_SLANG=1 to try it first for diagnostics, or
+#                  CADA_NO_SLANG=1 to disable it completely.
+#   python-sat  -> exact SAT proofs for equivalence on very large supports
+#                  (otherwise: exhaustive for small supports + heavy random
+#                   simulation, which is already exact for <=16 variables).
+#   PyYAML      -> nicer config parsing (otherwise a built-in mini-parser).
+#
+# Install for development only:
+#   pip install pyslang python-sat PyYAML pyinstaller
+
+pyslang>=7.0 ; extra == "dev"
+python-sat>=0.1.8 ; extra == "dev"
+PyYAML>=6.0 ; extra == "dev"
+pyinstaller>=6.0 ; extra == "dev"
