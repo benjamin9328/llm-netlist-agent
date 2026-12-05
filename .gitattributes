@@ -1,0 +1,8 @@
+# Normalize line endings to LF in the repo (submission target is Linux/RHEL8;
+# shell scripts and Python must be LF to run there).
+* text=auto eol=lf
+
+# Treat binaries as binary (no EOL conversion)
+*.pdf binary
+*.png binary
+*.jpg binary
