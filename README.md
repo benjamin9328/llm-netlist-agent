@@ -55,15 +55,20 @@ Full design: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 | Metric | Value |
 | --- | --- |
-| Requests answered correctly | **612 / 674 (90.8%)** |
-| Final score (best of the two models per case) | **594.8** |
-| Score with GPT-4o-mini / Claude Haiku 4.5 | 567 / 562 |
-| Analysis and transformation requests | 568 / 628 correct (90.4%) |
+| Analysis and transformation requests, GPT-4o-mini | **567 / 628 correct (90.3%)** |
+| Analysis and transformation requests, Claude Haiku 4.5 | 562 / 628 correct (89.5%) |
 | Optimization requests (scored by cost relative to the best cost) | 26.8 / 46 |
+| Final score (better of the two models per case) | 594.8 |
+| All requests, better model per case | 612 / 674 (90.8%) |
+
+The 100 hidden cases contain 674 requests: 628 analysis and transformation requests,
+scored correct or incorrect, and 46 optimization requests, scored by cost. The per-model
+rows count a single run of one model; the last two rows take, for each case, the model
+that scored higher.
 
 Each request is worth one point; optimization requests earn the best cost divided by our
-cost. The two models score almost the same (567 vs. 562), which shows the router-first
-design working as intended: changing the model barely changes the result.
+cost. The two models score almost the same (90.3% vs. 89.5%), which shows the
+router-first design working as intended: changing the model barely changes the result.
 
 **Where points were lost.** Optimization requests were the weakest part: 10 of 46 produced
 no scored result, and most others were valid but larger than the best cost. Among the
